@@ -1,0 +1,8 @@
+[[redirects]]
+  from = "/*"
+  to = "https://generativelanguage.googleapis.com/:splat"
+  status = 200
+  force = true
+
+
+
