@@ -1,3 +1,7 @@
+[[edge_functions]]
+  path = "/or/*"
+  function = "or"
+
 [[redirects]]
   from = "/*"
   to = "https://generativelanguage.googleapis.com/:splat"
